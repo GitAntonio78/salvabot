@@ -6,13 +6,13 @@
         "ticker": "VWCE.DE",
         "prezzo_di_carico": 170.94000244140625,
         "quota_investita": 30.0,
-        "ultima_variazione_pct": -0.015561036762130354
+        "ultima_variazione_pct": -0.016848045171870697
       }
     },
     "in_raffreddamento_fino_al": null
   },
   "portafoglio": {
-    "saldo_investito": 29.53316889713609,
+    "saldo_investito": 29.49455864484388,
     "salvadanaio": 0.0,
     "storico_saldo": [
       30.0,
@@ -205,7 +205,8 @@
       29.03825980181249,
       29.45594839255167,
       29.03825980181249,
-      29.53316889713609
+      29.53316889713609,
+      29.49455864484388
     ],
     "storico_eventi": [
       {
@@ -260,8 +261,8 @@
         "evento": false
       },
       {
-        "data_ora": "01/12 08:30",
-        "saldo": 29.53,
+        "data_ora": "01/12 10:10",
+        "saldo": 29.49,
         "evento": false
       }
     ],
@@ -284,16 +285,16 @@
       }
     ],
     "giorno_contatore_controlli": "01/12",
-    "controlli_oggi": 2,
+    "controlli_oggi": 3,
     "ultima_valutazione": {
-      "data_ora": "01/12 08:30",
+      "data_ora": "01/12 10:10",
       "soglia": 2,
       "candidati": [
         {
           "ticker": "VWCE.DE",
           "etichetta": "ETF",
           "criteri": 3,
-          "volatilita": 0.16,
+          "volatilita": 0.159,
           "in_portafoglio": true
         },
         {
@@ -307,7 +308,7 @@
           "ticker": "BTC-USD",
           "etichetta": "Crypto",
           "criteri": 3,
-          "volatilita": 0.334,
+          "volatilita": 0.335,
           "in_portafoglio": false
         },
         {
@@ -328,7 +329,7 @@
           "ticker": "EUNA.DE",
           "etichetta": "ETF",
           "criteri": 2,
-          "volatilita": 0.036,
+          "volatilita": 0.035,
           "in_portafoglio": false
         },
         {
@@ -342,7 +343,7 @@
           "ticker": "ETH-USD",
           "etichetta": "Crypto",
           "criteri": 2,
-          "volatilita": 0.416,
+          "volatilita": 0.417,
           "in_portafoglio": false
         }
       ],
