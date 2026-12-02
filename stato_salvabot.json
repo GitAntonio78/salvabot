@@ -6,13 +6,13 @@
         "ticker": "VWCE.DE",
         "prezzo_di_carico": 170.94000244140625,
         "quota_investita": 30.0,
-        "ultima_variazione_pct": -0.00549901970270802
+        "ultima_variazione_pct": -0.0052650587482115955
       }
     },
     "in_raffreddamento_fino_al": null
   },
   "portafoglio": {
-    "saldo_investito": 29.835029408918757,
+    "saldo_investito": 29.84204823755365,
     "salvadanaio": 0.0,
     "storico_saldo": [
       30.0,
@@ -209,7 +209,8 @@
       29.49455864484388,
       29.45594839255167,
       29.782378821436645,
-      29.835029408918757
+      29.835029408918757,
+      29.84204823755365
     ],
     "storico_eventi": [
       {
@@ -264,7 +265,7 @@
         "evento": false
       },
       {
-        "data_ora": "02/12 15:03",
+        "data_ora": "02/12 16:59",
         "saldo": 29.84,
         "evento": false
       }
@@ -288,9 +289,9 @@
       }
     ],
     "giorno_contatore_controlli": "02/12",
-    "controlli_oggi": 3,
+    "controlli_oggi": 4,
     "ultima_valutazione": {
-      "data_ora": "02/12 15:03",
+      "data_ora": "02/12 16:59",
       "soglia": 2,
       "candidati": [
         {
@@ -332,14 +333,14 @@
           "ticker": "EUNA.DE",
           "etichetta": "ETF",
           "criteri": 2,
-          "volatilita": 0.035,
+          "volatilita": 0.036,
           "in_portafoglio": false
         },
         {
           "ticker": "GOOGL",
           "etichetta": "Azione",
           "criteri": 2,
-          "volatilita": 0.393,
+          "volatilita": 0.394,
           "in_portafoglio": false
         },
         {
