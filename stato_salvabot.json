@@ -212,6 +212,7 @@
       29.835029408918757,
       29.84204823755365,
       29.894698825035768,
+      29.97191932962019,
       29.97191932962019
     ],
     "storico_eventi": [
@@ -267,16 +268,12 @@
         "evento": false
       },
       {
-        "data_ora": "03/12 17:12",
+        "data_ora": "03/12 19:28",
         "saldo": 29.97,
         "evento": false
       }
     ],
     "storico_controlli_sicurezza": [
-      {
-        "data_ora": "02/12 13:03",
-        "esito": "Nessuna variazione critica."
-      },
       {
         "data_ora": "02/12 15:03",
         "esito": "Nessuna variazione critica."
@@ -288,12 +285,16 @@
       {
         "data_ora": "03/12 17:12",
         "esito": "Nessuna variazione critica."
+      },
+      {
+        "data_ora": "03/12 19:28",
+        "esito": "Nessuna variazione critica."
       }
     ],
     "giorno_contatore_controlli": "03/12",
-    "controlli_oggi": 2,
+    "controlli_oggi": 3,
     "ultima_valutazione": {
-      "data_ora": "03/12 17:12",
+      "data_ora": "03/12 19:28",
       "soglia": 2,
       "candidati": [
         {
@@ -314,21 +315,21 @@
           "ticker": "BTC-USD",
           "etichetta": "Crypto",
           "criteri": 3,
-          "volatilita": 0.346,
+          "volatilita": 0.378,
           "in_portafoglio": false
         },
         {
           "ticker": "MSFT",
           "etichetta": "Azione",
           "criteri": 3,
-          "volatilita": 0.379,
+          "volatilita": 0.38,
           "in_portafoglio": false
         },
         {
           "ticker": "AMZN",
           "etichetta": "Azione",
           "criteri": 3,
-          "volatilita": 0.425,
+          "volatilita": 0.426,
           "in_portafoglio": false
         },
         {
@@ -349,7 +350,7 @@
           "ticker": "ETH-USD",
           "etichetta": "Crypto",
           "criteri": 2,
-          "volatilita": 0.405,
+          "volatilita": 0.41,
           "in_portafoglio": false
         }
       ],
