@@ -6,13 +6,13 @@
         "ticker": "VWCE.DE",
         "prezzo_di_carico": 170.94000244140625,
         "quota_investita": 30.0,
-        "ultima_variazione_pct": -0.007371064394695433
+        "ultima_variazione_pct": -0.01251900876965281
       }
     },
     "in_raffreddamento_fino_al": null
   },
   "portafoglio": {
-    "saldo_investito": 29.778868068159134,
+    "saldo_investito": 29.624429736910415,
     "salvadanaio": 0.0,
     "storico_saldo": [
       30.0,
@@ -215,7 +215,8 @@
       29.97191932962019,
       29.97191932962019,
       29.97191932962019,
-      29.778868068159134
+      29.778868068159134,
+      29.624429736910415
     ],
     "storico_eventi": [
       {
@@ -270,16 +271,12 @@
         "evento": false
       },
       {
-        "data_ora": "04/12 10:48",
-        "saldo": 29.78,
+        "data_ora": "04/12 15:55",
+        "saldo": 29.62,
         "evento": false
       }
     ],
     "storico_controlli_sicurezza": [
-      {
-        "data_ora": "02/12 15:03",
-        "esito": "Nessuna variazione critica."
-      },
       {
         "data_ora": "03/12 09:00",
         "esito": "Nessuna variazione critica."
@@ -291,19 +288,23 @@
       {
         "data_ora": "03/12 19:28",
         "esito": "Nessuna variazione critica."
+      },
+      {
+        "data_ora": "04/12 15:55",
+        "esito": "Nessuna variazione critica."
       }
     ],
     "giorno_contatore_controlli": "04/12",
-    "controlli_oggi": 1,
+    "controlli_oggi": 2,
     "ultima_valutazione": {
-      "data_ora": "04/12 10:48",
+      "data_ora": "04/12 15:55",
       "soglia": 2,
       "candidati": [
         {
           "ticker": "VWCE.DE",
           "etichetta": "ETF",
           "criteri": 3,
-          "volatilita": 0.159,
+          "volatilita": 0.16,
           "in_portafoglio": true
         },
         {
@@ -317,7 +318,7 @@
           "ticker": "MSFT",
           "etichetta": "Azione",
           "criteri": 3,
-          "volatilita": 0.38,
+          "volatilita": 0.383,
           "in_portafoglio": false
         },
         {
