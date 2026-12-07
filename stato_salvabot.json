@@ -225,6 +225,7 @@
       29.65251040729023,
       29.65251040729023,
       29.65251040729023,
+      29.65251040729023,
       29.65251040729023
     ],
     "storico_eventi": [
@@ -234,11 +235,6 @@
       }
     ],
     "storico_punti": [
-      {
-        "data_ora": "27/11 23:23",
-        "saldo": 28.69,
-        "evento": false
-      },
       {
         "data_ora": "28/11 23:37",
         "saldo": 29.04,
@@ -283,13 +279,14 @@
         "data_ora": "06/12 22:20",
         "saldo": 29.65,
         "evento": false
+      },
+      {
+        "data_ora": "07/12 00:08",
+        "saldo": 29.65,
+        "evento": false
       }
     ],
     "storico_controlli_sicurezza": [
-      {
-        "data_ora": "05/12 22:15",
-        "esito": "Nessuna variazione critica."
-      },
       {
         "data_ora": "05/12 23:58",
         "esito": "Nessuna variazione critica."
@@ -301,12 +298,16 @@
       {
         "data_ora": "06/12 22:20",
         "esito": "Nessuna variazione critica."
+      },
+      {
+        "data_ora": "07/12 00:08",
+        "esito": "Nessuna variazione critica."
       }
     ],
-    "giorno_contatore_controlli": "06/12",
-    "controlli_oggi": 3,
+    "giorno_contatore_controlli": "07/12",
+    "controlli_oggi": 1,
     "ultima_valutazione": {
-      "data_ora": "06/12 22:20",
+      "data_ora": "07/12 00:08",
       "soglia": 2,
       "candidati": [
         {
@@ -355,14 +356,14 @@
           "ticker": "BTC-USD",
           "etichetta": "Crypto",
           "criteri": 2,
-          "volatilita": 0.453,
+          "volatilita": 0.456,
           "in_portafoglio": false
         },
         {
           "ticker": "ETH-USD",
           "etichetta": "Crypto",
           "criteri": 2,
-          "volatilita": 0.481,
+          "volatilita": 0.48,
           "in_portafoglio": false
         }
       ],
