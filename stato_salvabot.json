@@ -233,6 +233,7 @@
       29.65251040729023,
       29.65251040729023,
       29.14004754557909,
+      29.17514972251392,
       29.17514972251392
     ],
     "storico_eventi": [
@@ -288,16 +289,12 @@
         "evento": false
       },
       {
-        "data_ora": "09/12 01:15",
+        "data_ora": "09/12 03:39",
         "saldo": 29.18,
         "evento": false
       }
     ],
     "storico_controlli_sicurezza": [
-      {
-        "data_ora": "08/12 04:15",
-        "esito": "Nessuna variazione critica."
-      },
       {
         "data_ora": "08/12 06:04",
         "esito": "Nessuna variazione critica."
@@ -309,12 +306,16 @@
       {
         "data_ora": "09/12 01:15",
         "esito": "Nessuna variazione critica."
+      },
+      {
+        "data_ora": "09/12 03:39",
+        "esito": "Nessuna variazione critica."
       }
     ],
     "giorno_contatore_controlli": "09/12",
-    "controlli_oggi": 1,
+    "controlli_oggi": 2,
     "ultima_valutazione": {
-      "data_ora": "09/12 01:15",
+      "data_ora": "09/12 03:39",
       "soglia": 2,
       "candidati": [
         {
@@ -328,21 +329,21 @@
           "ticker": "AAPL",
           "etichetta": "Azione",
           "criteri": 3,
-          "volatilita": 0.245,
+          "volatilita": 0.211,
           "in_portafoglio": false
         },
         {
           "ticker": "MSFT",
           "etichetta": "Azione",
           "criteri": 3,
-          "volatilita": 0.287,
+          "volatilita": 0.29,
           "in_portafoglio": false
         },
         {
           "ticker": "AMZN",
           "etichetta": "Azione",
           "criteri": 3,
-          "volatilita": 0.421,
+          "volatilita": 0.334,
           "in_portafoglio": false
         },
         {
@@ -356,7 +357,7 @@
           "ticker": "GOOGL",
           "etichetta": "Azione",
           "criteri": 2,
-          "volatilita": 0.394,
+          "volatilita": 0.377,
           "in_portafoglio": false
         },
         {
