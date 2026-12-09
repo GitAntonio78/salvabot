@@ -234,6 +234,7 @@
       29.65251040729023,
       29.14004754557909,
       29.17514972251392,
+      29.17514972251392,
       29.17514972251392
     ],
     "storico_eventi": [
@@ -289,7 +290,7 @@
         "evento": false
       },
       {
-        "data_ora": "09/12 03:39",
+        "data_ora": "09/12 06:06",
         "saldo": 29.18,
         "evento": false
       }
@@ -313,9 +314,9 @@
       }
     ],
     "giorno_contatore_controlli": "09/12",
-    "controlli_oggi": 2,
+    "controlli_oggi": 3,
     "ultima_valutazione": {
-      "data_ora": "09/12 03:39",
+      "data_ora": "09/12 06:06",
       "soglia": 2,
       "candidati": [
         {
