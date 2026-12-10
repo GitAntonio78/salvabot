@@ -6,13 +6,13 @@
         "ticker": "VWCE.DE",
         "prezzo_di_carico": 170.94000244140625,
         "quota_investita": 30.0,
-        "ultima_variazione_pct": -0.02866508181403023
+        "ultima_variazione_pct": -0.02831400648627959
       }
     },
     "in_raffreddamento_fino_al": null
   },
   "portafoglio": {
-    "saldo_investito": 29.14004754557909,
+    "saldo_investito": 29.150579805411613,
     "salvadanaio": 0.0,
     "storico_saldo": [
       30.0,
@@ -238,7 +238,8 @@
       29.17514972251392,
       29.340117635675036,
       29.14004754557909,
-      29.14004754557909
+      29.14004754557909,
+      29.150579805411613
     ],
     "storico_eventi": [
       {
@@ -293,8 +294,8 @@
         "evento": false
       },
       {
-        "data_ora": "10/12 07:33",
-        "saldo": 29.14,
+        "data_ora": "10/12 09:56",
+        "saldo": 29.15,
         "evento": false
       }
     ],
@@ -317,9 +318,9 @@
       }
     ],
     "giorno_contatore_controlli": "10/12",
-    "controlli_oggi": 2,
+    "controlli_oggi": 3,
     "ultima_valutazione": {
-      "data_ora": "10/12 07:33",
+      "data_ora": "10/12 09:56",
       "soglia": 2,
       "candidati": [
         {
@@ -368,14 +369,14 @@
           "ticker": "BTC-USD",
           "etichetta": "Crypto",
           "criteri": 2,
-          "volatilita": 0.474,
+          "volatilita": 0.478,
           "in_portafoglio": false
         },
         {
           "ticker": "ETH-USD",
           "etichetta": "Crypto",
           "criteri": 2,
-          "volatilita": 0.487,
+          "volatilita": 0.489,
           "in_portafoglio": false
         }
       ],
