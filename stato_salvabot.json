@@ -6,13 +6,13 @@
         "ticker": "VWCE.DE",
         "prezzo_di_carico": 170.94000244140625,
         "quota_investita": 30.0,
-        "ultima_variazione_pct": -0.03346204012524097
+        "ultima_variazione_pct": -0.034749048534981314
       }
     },
     "in_raffreddamento_fino_al": null
   },
   "portafoglio": {
-    "saldo_investito": 28.996138796242768,
+    "saldo_investito": 28.957528543950563,
     "salvadanaio": 0.0,
     "storico_saldo": [
       30.0,
@@ -246,7 +246,8 @@
       28.627587361788077,
       28.996138796242768,
       28.996138796242768,
-      28.996138796242768
+      28.996138796242768,
+      28.957528543950563
     ],
     "storico_eventi": [
       {
@@ -301,8 +302,8 @@
         "evento": false
       },
       {
-        "data_ora": "12/12 09:27",
-        "saldo": 29.0,
+        "data_ora": "12/12 11:28",
+        "saldo": 28.96,
         "evento": false
       }
     ],
@@ -325,9 +326,9 @@
       }
     ],
     "giorno_contatore_controlli": "12/12",
-    "controlli_oggi": 3,
+    "controlli_oggi": 4,
     "ultima_valutazione": {
-      "data_ora": "12/12 09:27",
+      "data_ora": "12/12 11:28",
       "soglia": 2,
       "candidati": [
         {
