@@ -6,13 +6,13 @@
         "ticker": "VWCE.DE",
         "prezzo_di_carico": 170.94000244140625,
         "quota_investita": 30.0,
-        "ultima_variazione_pct": -0.044694040485153436
+        "ultima_variazione_pct": -0.04504502654890007
       }
     },
     "in_raffreddamento_fino_al": null
   },
   "portafoglio": {
-    "saldo_investito": 28.659178785445395,
+    "saldo_investito": 28.648649203532997,
     "salvadanaio": 0.0,
     "storico_saldo": [
       30.0,
@@ -257,7 +257,8 @@
       28.957528543950563,
       28.96454737258545,
       28.957528543950563,
-      28.659178785445395
+      28.659178785445395,
+      28.648649203532997
     ],
     "storico_eventi": [
       {
@@ -312,16 +313,12 @@
         "evento": false
       },
       {
-        "data_ora": "15/12 11:57",
-        "saldo": 28.66,
+        "data_ora": "15/12 13:51",
+        "saldo": 28.65,
         "evento": false
       }
     ],
     "storico_controlli_sicurezza": [
-      {
-        "data_ora": "14/12 05:36",
-        "esito": "Nessuna variazione critica."
-      },
       {
         "data_ora": "14/12 07:44",
         "esito": "Nessuna variazione critica."
@@ -333,12 +330,16 @@
       {
         "data_ora": "15/12 11:57",
         "esito": "Nessuna variazione critica."
+      },
+      {
+        "data_ora": "15/12 13:51",
+        "esito": "Nessuna variazione critica."
       }
     ],
     "giorno_contatore_controlli": "15/12",
-    "controlli_oggi": 2,
+    "controlli_oggi": 3,
     "ultima_valutazione": {
-      "data_ora": "15/12 11:57",
+      "data_ora": "15/12 13:51",
       "soglia": 2,
       "candidati": [
         {
