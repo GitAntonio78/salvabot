@@ -6,13 +6,13 @@
         "ticker": "VWCE.DE",
         "prezzo_di_carico": 170.94000244140625,
         "quota_investita": 30.0,
-        "ultima_variazione_pct": -0.034749048534981314
+        "ultima_variazione_pct": -0.044694040485153436
       }
     },
     "in_raffreddamento_fino_al": null
   },
   "portafoglio": {
-    "saldo_investito": 28.957528543950563,
+    "saldo_investito": 28.659178785445395,
     "salvadanaio": 0.0,
     "storico_saldo": [
       30.0,
@@ -256,7 +256,8 @@
       28.957528543950563,
       28.957528543950563,
       28.96454737258545,
-      28.957528543950563
+      28.957528543950563,
+      28.659178785445395
     ],
     "storico_eventi": [
       {
@@ -311,16 +312,12 @@
         "evento": false
       },
       {
-        "data_ora": "15/12 03:34",
-        "saldo": 28.96,
+        "data_ora": "15/12 11:57",
+        "saldo": 28.66,
         "evento": false
       }
     ],
     "storico_controlli_sicurezza": [
-      {
-        "data_ora": "13/12 22:50",
-        "esito": "Nessuna variazione critica."
-      },
       {
         "data_ora": "14/12 05:36",
         "esito": "Nessuna variazione critica."
@@ -332,12 +329,16 @@
       {
         "data_ora": "15/12 03:34",
         "esito": "Nessuna variazione critica."
+      },
+      {
+        "data_ora": "15/12 11:57",
+        "esito": "Nessuna variazione critica."
       }
     ],
     "giorno_contatore_controlli": "15/12",
-    "controlli_oggi": 1,
+    "controlli_oggi": 2,
     "ultima_valutazione": {
-      "data_ora": "15/12 03:34",
+      "data_ora": "15/12 11:57",
       "soglia": 2,
       "candidati": [
         {
@@ -386,14 +387,14 @@
           "ticker": "BTC-USD",
           "etichetta": "Crypto",
           "criteri": 2,
-          "volatilita": 0.487,
+          "volatilita": 0.484,
           "in_portafoglio": false
         },
         {
           "ticker": "ETH-USD",
           "etichetta": "Crypto",
           "criteri": 2,
-          "volatilita": 0.494,
+          "volatilita": 0.493,
           "in_portafoglio": false
         }
       ],
