@@ -264,6 +264,7 @@
       28.873289210731247,
       28.409968861144844,
       28.473149030539357,
+      28.37486668421002,
       28.37486668421002
     ],
     "storico_eventi": [
@@ -319,16 +320,12 @@
         "evento": false
       },
       {
-        "data_ora": "16/12 17:56",
+        "data_ora": "16/12 22:35",
         "saldo": 28.37,
         "evento": false
       }
     ],
     "storico_controlli_sicurezza": [
-      {
-        "data_ora": "16/12 02:56",
-        "esito": "Nessuna variazione critica."
-      },
       {
         "data_ora": "16/12 07:21",
         "esito": "Nessuna variazione critica."
@@ -340,12 +337,16 @@
       {
         "data_ora": "16/12 17:56",
         "esito": "Nessuna variazione critica."
+      },
+      {
+        "data_ora": "16/12 22:35",
+        "esito": "Nessuna variazione critica."
       }
     ],
     "giorno_contatore_controlli": "16/12",
-    "controlli_oggi": 5,
+    "controlli_oggi": 6,
     "ultima_valutazione": {
-      "data_ora": "16/12 17:56",
+      "data_ora": "16/12 22:35",
       "soglia": 2,
       "candidati": [
         {
@@ -387,21 +388,21 @@
           "ticker": "GOOGL",
           "etichetta": "Azione",
           "criteri": 2,
-          "volatilita": 0.365,
+          "volatilita": 0.366,
           "in_portafoglio": false
         },
         {
           "ticker": "BTC-USD",
           "etichetta": "Crypto",
           "criteri": 2,
-          "volatilita": 0.488,
+          "volatilita": 0.486,
           "in_portafoglio": false
         },
         {
           "ticker": "ETH-USD",
           "etichetta": "Crypto",
           "criteri": 2,
-          "volatilita": 0.496,
+          "volatilita": 0.492,
           "in_portafoglio": false
         }
       ],
