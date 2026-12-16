@@ -6,13 +6,13 @@
         "ticker": "VWCE.DE",
         "prezzo_di_carico": 170.94000244140625,
         "quota_investita": 30.0,
-        "ultima_variazione_pct": -0.05300103796183857
+        "ultima_variazione_pct": -0.05089503231535473
       }
     },
     "in_raffreddamento_fino_al": null
   },
   "portafoglio": {
-    "saldo_investito": 28.409968861144844,
+    "saldo_investito": 28.473149030539357,
     "salvadanaio": 0.0,
     "storico_saldo": [
       30.0,
@@ -262,7 +262,8 @@
       28.469638277261854,
       28.873289210731247,
       28.873289210731247,
-      28.409968861144844
+      28.409968861144844,
+      28.473149030539357
     ],
     "storico_eventi": [
       {
@@ -317,8 +318,8 @@
         "evento": false
       },
       {
-        "data_ora": "16/12 08:28",
-        "saldo": 28.41,
+        "data_ora": "16/12 09:37",
+        "saldo": 28.47,
         "evento": false
       }
     ],
@@ -341,9 +342,9 @@
       }
     ],
     "giorno_contatore_controlli": "16/12",
-    "controlli_oggi": 3,
+    "controlli_oggi": 4,
     "ultima_valutazione": {
-      "data_ora": "16/12 08:28",
+      "data_ora": "16/12 09:37",
       "soglia": 2,
       "candidati": [
         {
@@ -399,7 +400,7 @@
           "ticker": "ETH-USD",
           "etichetta": "Crypto",
           "criteri": 2,
-          "volatilita": 0.492,
+          "volatilita": 0.491,
           "in_portafoglio": false
         }
       ],
