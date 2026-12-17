@@ -269,6 +269,7 @@
       28.416987689779734,
       28.416987689779734,
       28.89083762127854,
+      29.213759974806127,
       29.213759974806127
     ],
     "storico_eventi": [
@@ -324,16 +325,12 @@
         "evento": false
       },
       {
-        "data_ora": "17/12 19:41",
+        "data_ora": "17/12 21:58",
         "saldo": 29.21,
         "evento": false
       }
     ],
     "storico_controlli_sicurezza": [
-      {
-        "data_ora": "16/12 22:35",
-        "esito": "Nessuna variazione critica."
-      },
       {
         "data_ora": "16/12 23:58",
         "esito": "Nessuna variazione critica."
@@ -345,12 +342,16 @@
       {
         "data_ora": "17/12 19:41",
         "esito": "Nessuna variazione critica."
+      },
+      {
+        "data_ora": "17/12 21:58",
+        "esito": "Nessuna variazione critica."
       }
     ],
     "giorno_contatore_controlli": "17/12",
-    "controlli_oggi": 3,
+    "controlli_oggi": 4,
     "ultima_valutazione": {
-      "data_ora": "17/12 19:41",
+      "data_ora": "17/12 21:58",
       "soglia": 2,
       "candidati": [
         {
@@ -371,7 +372,7 @@
           "ticker": "MSFT",
           "etichetta": "Azione",
           "criteri": 3,
-          "volatilita": 0.299,
+          "volatilita": 0.298,
           "in_portafoglio": false
         },
         {
@@ -406,7 +407,7 @@
           "ticker": "ETH-USD",
           "etichetta": "Crypto",
           "criteri": 2,
-          "volatilita": 0.505,
+          "volatilita": 0.506,
           "in_portafoglio": false
         }
       ],
