@@ -273,6 +273,7 @@
       29.213759974806127,
       28.37486668421002,
       29.255878302455724,
+      29.70866907012973,
       29.70866907012973
     ],
     "storico_eventi": [
@@ -328,16 +329,12 @@
         "evento": false
       },
       {
-        "data_ora": "18/12 19:41",
+        "data_ora": "18/12 21:52",
         "saldo": 29.71,
         "evento": false
       }
     ],
     "storico_controlli_sicurezza": [
-      {
-        "data_ora": "17/12 19:41",
-        "esito": "Nessuna variazione critica."
-      },
       {
         "data_ora": "17/12 21:58",
         "esito": "Nessuna variazione critica."
@@ -349,12 +346,16 @@
       {
         "data_ora": "18/12 19:41",
         "esito": "Nessuna variazione critica."
+      },
+      {
+        "data_ora": "18/12 21:52",
+        "esito": "Nessuna variazione critica."
       }
     ],
     "giorno_contatore_controlli": "18/12",
-    "controlli_oggi": 3,
+    "controlli_oggi": 4,
     "ultima_valutazione": {
-      "data_ora": "18/12 19:41",
+      "data_ora": "18/12 21:52",
       "soglia": 2,
       "candidati": [
         {
@@ -375,14 +376,14 @@
           "ticker": "MSFT",
           "etichetta": "Azione",
           "criteri": 3,
-          "volatilita": 0.3,
+          "volatilita": 0.301,
           "in_portafoglio": false
         },
         {
           "ticker": "AMZN",
           "etichetta": "Azione",
           "criteri": 3,
-          "volatilita": 0.331,
+          "volatilita": 0.329,
           "in_portafoglio": false
         },
         {
