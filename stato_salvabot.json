@@ -6,13 +6,13 @@
         "ticker": "VWCE.DE",
         "prezzo_di_carico": 170.94000244140625,
         "quota_investita": 30.0,
-        "ultima_variazione_pct": -0.02620800083979575
+        "ultima_variazione_pct": -0.0541711105263327
       }
     },
     "in_raffreddamento_fino_al": null
   },
   "portafoglio": {
-    "saldo_investito": 29.213759974806127,
+    "saldo_investito": 28.37486668421002,
     "salvadanaio": 0.0,
     "storico_saldo": [
       30.0,
@@ -270,7 +270,8 @@
       28.416987689779734,
       28.89083762127854,
       29.213759974806127,
-      29.213759974806127
+      29.213759974806127,
+      28.37486668421002
     ],
     "storico_eventi": [
       {
@@ -279,11 +280,6 @@
       }
     ],
     "storico_punti": [
-      {
-        "data_ora": "08/12 19:30",
-        "saldo": 29.14,
-        "evento": false
-      },
       {
         "data_ora": "09/12 22:24",
         "saldo": 29.34,
@@ -328,6 +324,11 @@
         "data_ora": "17/12 21:58",
         "saldo": 29.21,
         "evento": false
+      },
+      {
+        "data_ora": "18/12 00:58",
+        "saldo": 28.37,
+        "evento": false
       }
     ],
     "storico_controlli_sicurezza": [
@@ -348,17 +349,17 @@
         "esito": "Nessuna variazione critica."
       }
     ],
-    "giorno_contatore_controlli": "17/12",
-    "controlli_oggi": 4,
+    "giorno_contatore_controlli": "18/12",
+    "controlli_oggi": 1,
     "ultima_valutazione": {
-      "data_ora": "17/12 21:58",
+      "data_ora": "18/12 00:58",
       "soglia": 2,
       "candidati": [
         {
           "ticker": "VWCE.DE",
           "etichetta": "ETF",
           "criteri": 3,
-          "volatilita": 0.17,
+          "volatilita": 0.163,
           "in_portafoglio": true
         },
         {
@@ -386,7 +387,7 @@
           "ticker": "EUNA.DE",
           "etichetta": "ETF",
           "criteri": 2,
-          "volatilita": 0.036,
+          "volatilita": 0.035,
           "in_portafoglio": false
         },
         {
@@ -400,14 +401,14 @@
           "ticker": "BTC-USD",
           "etichetta": "Crypto",
           "criteri": 2,
-          "volatilita": 0.481,
+          "volatilita": 0.476,
           "in_portafoglio": false
         },
         {
           "ticker": "ETH-USD",
           "etichetta": "Crypto",
           "criteri": 2,
-          "volatilita": 0.506,
+          "volatilita": 0.491,
           "in_portafoglio": false
         }
       ],
