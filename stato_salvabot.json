@@ -281,6 +281,7 @@
       29.213759974806127,
       29.213759974806127,
       29.213759974806127,
+      29.213759974806127,
       29.213759974806127
     ],
     "storico_eventi": [
@@ -336,16 +337,12 @@
         "evento": false
       },
       {
-        "data_ora": "20/12 19:15",
+        "data_ora": "20/12 21:29",
         "saldo": 29.21,
         "evento": false
       }
     ],
     "storico_controlli_sicurezza": [
-      {
-        "data_ora": "19/12 19:04",
-        "esito": "Nessuna variazione critica."
-      },
       {
         "data_ora": "19/12 21:11",
         "esito": "Nessuna variazione critica."
@@ -357,12 +354,16 @@
       {
         "data_ora": "20/12 19:15",
         "esito": "Nessuna variazione critica."
+      },
+      {
+        "data_ora": "20/12 21:29",
+        "esito": "Nessuna variazione critica."
       }
     ],
     "giorno_contatore_controlli": "20/12",
-    "controlli_oggi": 2,
+    "controlli_oggi": 3,
     "ultima_valutazione": {
-      "data_ora": "20/12 19:15",
+      "data_ora": "20/12 21:29",
       "soglia": 2,
       "candidati": [
         {
