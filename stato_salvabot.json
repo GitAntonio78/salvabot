@@ -6,13 +6,13 @@
         "ticker": "VWCE.DE",
         "prezzo_di_carico": 170.94000244140625,
         "quota_investita": 30.0,
-        "ultima_variazione_pct": -0.006435042048701727
+        "ultima_variazione_pct": -0.006786028112448365
       }
     },
     "in_raffreddamento_fino_al": null
   },
   "portafoglio": {
-    "saldo_investito": 29.80694873853895,
+    "saldo_investito": 29.79641915662655,
     "salvadanaio": 0.0,
     "storico_saldo": [
       30.0,
@@ -284,7 +284,8 @@
       29.213759974806127,
       29.213759974806127,
       29.213759974806127,
-      29.80694873853895
+      29.80694873853895,
+      29.79641915662655
     ],
     "storico_eventi": [
       {
@@ -339,16 +340,12 @@
         "evento": false
       },
       {
-        "data_ora": "21/12 16:50",
-        "saldo": 29.81,
+        "data_ora": "21/12 22:31",
+        "saldo": 29.8,
         "evento": false
       }
     ],
     "storico_controlli_sicurezza": [
-      {
-        "data_ora": "20/12 13:16",
-        "esito": "Nessuna variazione critica."
-      },
       {
         "data_ora": "20/12 19:15",
         "esito": "Nessuna variazione critica."
@@ -360,12 +357,16 @@
       {
         "data_ora": "21/12 16:50",
         "esito": "Nessuna variazione critica."
+      },
+      {
+        "data_ora": "21/12 22:31",
+        "esito": "Nessuna variazione critica."
       }
     ],
     "giorno_contatore_controlli": "21/12",
-    "controlli_oggi": 2,
+    "controlli_oggi": 3,
     "ultima_valutazione": {
-      "data_ora": "21/12 16:50",
+      "data_ora": "21/12 22:31",
       "soglia": 2,
       "candidati": [
         {
@@ -379,21 +380,21 @@
           "ticker": "AAPL",
           "etichetta": "Azione",
           "criteri": 3,
-          "volatilita": 0.219,
+          "volatilita": 0.22,
           "in_portafoglio": false
         },
         {
           "ticker": "MSFT",
           "etichetta": "Azione",
           "criteri": 3,
-          "volatilita": 0.303,
+          "volatilita": 0.301,
           "in_portafoglio": false
         },
         {
           "ticker": "AMZN",
           "etichetta": "Azione",
           "criteri": 3,
-          "volatilita": 0.33,
+          "volatilita": 0.331,
           "in_portafoglio": false
         },
         {
@@ -407,7 +408,7 @@
           "ticker": "GOOGL",
           "etichetta": "Azione",
           "criteri": 2,
-          "volatilita": 0.377,
+          "volatilita": 0.376,
           "in_portafoglio": false
         },
         {
