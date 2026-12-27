@@ -307,6 +307,7 @@
       29.898209578313274,
       29.898209578313274,
       29.898209578313274,
+      29.898209578313274,
       29.898209578313274
     ],
     "storico_eventi": [
@@ -362,16 +363,12 @@
         "evento": false
       },
       {
-        "data_ora": "27/12 01:00",
+        "data_ora": "27/12 14:31",
         "saldo": 29.9,
         "evento": false
       }
     ],
     "storico_controlli_sicurezza": [
-      {
-        "data_ora": "25/12 22:46",
-        "esito": "Nessuna variazione critica."
-      },
       {
         "data_ora": "26/12 14:08",
         "esito": "Nessuna variazione critica."
@@ -383,12 +380,16 @@
       {
         "data_ora": "26/12 21:42",
         "esito": "Nessuna variazione critica."
+      },
+      {
+        "data_ora": "27/12 14:31",
+        "esito": "Nessuna variazione critica."
       }
     ],
     "giorno_contatore_controlli": "27/12",
-    "controlli_oggi": 1,
+    "controlli_oggi": 2,
     "ultima_valutazione": {
-      "data_ora": "27/12 01:00",
+      "data_ora": "27/12 14:31",
       "soglia": 2,
       "candidati": [
         {
@@ -437,7 +438,7 @@
           "ticker": "BTC-USD",
           "etichetta": "Crypto",
           "criteri": 2,
-          "volatilita": 0.491,
+          "volatilita": 0.492,
           "in_portafoglio": false
         },
         {
