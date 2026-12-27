@@ -306,6 +306,7 @@
       29.898209578313274,
       29.898209578313274,
       29.898209578313274,
+      29.898209578313274,
       29.898209578313274
     ],
     "storico_eventi": [
@@ -315,11 +316,6 @@
       }
     ],
     "storico_punti": [
-      {
-        "data_ora": "17/12 21:58",
-        "saldo": 29.21,
-        "evento": false
-      },
       {
         "data_ora": "18/12 21:52",
         "saldo": 29.71,
@@ -364,6 +360,11 @@
         "data_ora": "26/12 21:42",
         "saldo": 29.9,
         "evento": false
+      },
+      {
+        "data_ora": "27/12 01:00",
+        "saldo": 29.9,
+        "evento": false
       }
     ],
     "storico_controlli_sicurezza": [
@@ -384,10 +385,10 @@
         "esito": "Nessuna variazione critica."
       }
     ],
-    "giorno_contatore_controlli": "26/12",
-    "controlli_oggi": 4,
+    "giorno_contatore_controlli": "27/12",
+    "controlli_oggi": 1,
     "ultima_valutazione": {
-      "data_ora": "26/12 21:42",
+      "data_ora": "27/12 01:00",
       "soglia": 2,
       "candidati": [
         {
