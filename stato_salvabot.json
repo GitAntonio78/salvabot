@@ -6,13 +6,13 @@
         "ticker": "VWCE.DE",
         "prezzo_di_carico": 170.94000244140625,
         "quota_investita": 30.0,
-        "ultima_variazione_pct": -0.0033930140562241826
+        "ultima_variazione_pct": 0.003977961074467245
       }
     },
     "in_raffreddamento_fino_al": null
   },
   "portafoglio": {
-    "saldo_investito": 29.898209578313274,
+    "saldo_investito": 30.119338832234018,
     "salvadanaio": 0.0,
     "storico_saldo": [
       30.0,
@@ -311,7 +311,8 @@
       29.898209578313274,
       29.898209578313274,
       29.898209578313274,
-      29.898209578313274
+      29.898209578313274,
+      30.119338832234018
     ],
     "storico_eventi": [
       {
@@ -366,16 +367,12 @@
         "evento": false
       },
       {
-        "data_ora": "28/12 01:39",
-        "saldo": 29.9,
+        "data_ora": "28/12 17:44",
+        "saldo": 30.12,
         "evento": false
       }
     ],
     "storico_controlli_sicurezza": [
-      {
-        "data_ora": "26/12 21:42",
-        "esito": "Nessuna variazione critica."
-      },
       {
         "data_ora": "27/12 14:31",
         "esito": "Nessuna variazione critica."
@@ -387,12 +384,16 @@
       {
         "data_ora": "27/12 22:08",
         "esito": "Nessuna variazione critica."
+      },
+      {
+        "data_ora": "28/12 17:44",
+        "esito": "Nessuna variazione critica."
       }
     ],
     "giorno_contatore_controlli": "28/12",
-    "controlli_oggi": 1,
+    "controlli_oggi": 2,
     "ultima_valutazione": {
-      "data_ora": "28/12 01:39",
+      "data_ora": "28/12 17:44",
       "soglia": 2,
       "candidati": [
         {
@@ -406,7 +407,7 @@
           "ticker": "AAPL",
           "etichetta": "Azione",
           "criteri": 3,
-          "volatilita": 0.219,
+          "volatilita": 0.217,
           "in_portafoglio": false
         },
         {
@@ -427,7 +428,7 @@
           "ticker": "AMZN",
           "etichetta": "Azione",
           "criteri": 2,
-          "volatilita": 0.33,
+          "volatilita": 0.328,
           "in_portafoglio": false
         },
         {
