@@ -314,6 +314,7 @@
       29.898209578313274,
       30.119338832234018,
       30.119338832234018,
+      30.119338832234018,
       30.119338832234018
     ],
     "storico_eventi": [
@@ -369,7 +370,7 @@
         "evento": false
       },
       {
-        "data_ora": "29/12 01:46",
+        "data_ora": "29/12 03:58",
         "saldo": 30.12,
         "evento": false
       }
@@ -393,9 +394,9 @@
       }
     ],
     "giorno_contatore_controlli": "29/12",
-    "controlli_oggi": 2,
+    "controlli_oggi": 3,
     "ultima_valutazione": {
-      "data_ora": "29/12 01:46",
+      "data_ora": "29/12 03:58",
       "soglia": 2,
       "candidati": [
         {
@@ -409,7 +410,7 @@
           "ticker": "AAPL",
           "etichetta": "Azione",
           "criteri": 3,
-          "volatilita": 0.219,
+          "volatilita": 0.217,
           "in_portafoglio": false
         },
         {
@@ -430,7 +431,7 @@
           "ticker": "AMZN",
           "etichetta": "Azione",
           "criteri": 2,
-          "volatilita": 0.33,
+          "volatilita": 0.328,
           "in_portafoglio": false
         },
         {
