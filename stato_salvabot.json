@@ -6,13 +6,13 @@
         "ticker": "VWCE.DE",
         "prezzo_di_carico": 170.94000244140625,
         "quota_investita": 30.0,
-        "ultima_variazione_pct": 0.007137014176195004
+        "ultima_variazione_pct": 0.003977961074467245
       }
     },
     "in_raffreddamento_fino_al": null
   },
   "portafoglio": {
-    "saldo_investito": 30.214110425285853,
+    "saldo_investito": 30.119338832234018,
     "salvadanaio": 0.0,
     "storico_saldo": [
       30.0,
@@ -317,7 +317,8 @@
       30.119338832234018,
       30.119338832234018,
       30.168478666438627,
-      30.214110425285853
+      30.214110425285853,
+      30.119338832234018
     ],
     "storico_eventi": [
       {
@@ -372,16 +373,12 @@
         "evento": false
       },
       {
-        "data_ora": "29/12 21:47",
-        "saldo": 30.21,
+        "data_ora": "29/12 23:28",
+        "saldo": 30.12,
         "evento": false
       }
     ],
     "storico_controlli_sicurezza": [
-      {
-        "data_ora": "29/12 00:09",
-        "esito": "Nessuna variazione critica."
-      },
       {
         "data_ora": "29/12 01:46",
         "esito": "Nessuna variazione critica."
@@ -393,19 +390,23 @@
       {
         "data_ora": "29/12 21:47",
         "esito": "Nessuna variazione critica."
+      },
+      {
+        "data_ora": "29/12 23:28",
+        "esito": "Nessuna variazione critica."
       }
     ],
     "giorno_contatore_controlli": "29/12",
-    "controlli_oggi": 5,
+    "controlli_oggi": 6,
     "ultima_valutazione": {
-      "data_ora": "29/12 21:47",
+      "data_ora": "29/12 23:28",
       "soglia": 2,
       "candidati": [
         {
           "ticker": "VWCE.DE",
           "etichetta": "ETF",
           "criteri": 3,
-          "volatilita": 0.172,
+          "volatilita": 0.173,
           "in_portafoglio": true
         },
         {
@@ -454,7 +455,7 @@
           "ticker": "ETH-USD",
           "etichetta": "Crypto",
           "criteri": 2,
-          "volatilita": 0.504,
+          "volatilita": 0.505,
           "in_portafoglio": false
         }
       ],
