@@ -313,6 +313,7 @@
       29.898209578313274,
       29.898209578313274,
       30.119338832234018,
+      30.119338832234018,
       30.119338832234018
     ],
     "storico_eventi": [
@@ -368,16 +369,12 @@
         "evento": false
       },
       {
-        "data_ora": "29/12 00:09",
+        "data_ora": "29/12 01:46",
         "saldo": 30.12,
         "evento": false
       }
     ],
     "storico_controlli_sicurezza": [
-      {
-        "data_ora": "27/12 19:37",
-        "esito": "Nessuna variazione critica."
-      },
       {
         "data_ora": "27/12 22:08",
         "esito": "Nessuna variazione critica."
@@ -389,12 +386,16 @@
       {
         "data_ora": "29/12 00:09",
         "esito": "Nessuna variazione critica."
+      },
+      {
+        "data_ora": "29/12 01:46",
+        "esito": "Nessuna variazione critica."
       }
     ],
     "giorno_contatore_controlli": "29/12",
-    "controlli_oggi": 1,
+    "controlli_oggi": 2,
     "ultima_valutazione": {
-      "data_ora": "29/12 00:09",
+      "data_ora": "29/12 01:46",
       "soglia": 2,
       "candidati": [
         {
@@ -408,7 +409,7 @@
           "ticker": "AAPL",
           "etichetta": "Azione",
           "criteri": 3,
-          "volatilita": 0.217,
+          "volatilita": 0.219,
           "in_portafoglio": false
         },
         {
@@ -429,7 +430,7 @@
           "ticker": "AMZN",
           "etichetta": "Azione",
           "criteri": 2,
-          "volatilita": 0.328,
+          "volatilita": 0.33,
           "in_portafoglio": false
         },
         {
@@ -449,7 +450,7 @@
         {
           "ticker": "ETH-USD",
           "etichetta": "Crypto",
-          "criteri": 2,
+          "criteri": 1,
           "volatilita": 0.504,
           "in_portafoglio": false
         }
