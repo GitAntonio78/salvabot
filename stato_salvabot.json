@@ -318,6 +318,7 @@
       30.119338832234018,
       30.168478666438627,
       30.214110425285853,
+      30.119338832234018,
       30.119338832234018
     ],
     "storico_eventi": [
@@ -327,11 +328,6 @@
       }
     ],
     "storico_punti": [
-      {
-        "data_ora": "20/12 21:29",
-        "saldo": 29.21,
-        "evento": false
-      },
       {
         "data_ora": "21/12 22:31",
         "saldo": 29.8,
@@ -376,6 +372,11 @@
         "data_ora": "29/12 23:28",
         "saldo": 30.12,
         "evento": false
+      },
+      {
+        "data_ora": "30/12 02:11",
+        "saldo": 30.12,
+        "evento": false
       }
     ],
     "storico_controlli_sicurezza": [
@@ -396,10 +397,10 @@
         "esito": "Nessuna variazione critica."
       }
     ],
-    "giorno_contatore_controlli": "29/12",
-    "controlli_oggi": 6,
+    "giorno_contatore_controlli": "30/12",
+    "controlli_oggi": 1,
     "ultima_valutazione": {
-      "data_ora": "29/12 23:28",
+      "data_ora": "30/12 02:11",
       "soglia": 2,
       "candidati": [
         {
@@ -413,7 +414,7 @@
           "ticker": "AAPL",
           "etichetta": "Azione",
           "criteri": 3,
-          "volatilita": 0.214,
+          "volatilita": 0.217,
           "in_portafoglio": false
         },
         {
@@ -424,17 +425,17 @@
           "in_portafoglio": false
         },
         {
-          "ticker": "AMZN",
-          "etichetta": "Azione",
-          "criteri": 3,
-          "volatilita": 0.326,
-          "in_portafoglio": false
-        },
-        {
           "ticker": "EUNA.DE",
           "etichetta": "ETF",
           "criteri": 2,
           "volatilita": 0.035,
+          "in_portafoglio": false
+        },
+        {
+          "ticker": "AMZN",
+          "etichetta": "Azione",
+          "criteri": 2,
+          "volatilita": 0.328,
           "in_portafoglio": false
         },
         {
@@ -455,7 +456,7 @@
           "ticker": "ETH-USD",
           "etichetta": "Crypto",
           "criteri": 2,
-          "volatilita": 0.505,
+          "volatilita": 0.504,
           "in_portafoglio": false
         }
       ],
