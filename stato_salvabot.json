@@ -320,6 +320,7 @@
       30.214110425285853,
       30.119338832234018,
       30.119338832234018,
+      30.386099845001983,
       30.386099845001983
     ],
     "storico_eventi": [
@@ -375,16 +376,12 @@
         "evento": false
       },
       {
-        "data_ora": "30/12 15:04",
+        "data_ora": "30/12 21:14",
         "saldo": 30.39,
         "evento": false
       }
     ],
     "storico_controlli_sicurezza": [
-      {
-        "data_ora": "29/12 15:45",
-        "esito": "Nessuna variazione critica."
-      },
       {
         "data_ora": "29/12 21:47",
         "esito": "Nessuna variazione critica."
@@ -396,12 +393,16 @@
       {
         "data_ora": "30/12 15:04",
         "esito": "Nessuna variazione critica."
+      },
+      {
+        "data_ora": "30/12 21:14",
+        "esito": "Nessuna variazione critica."
       }
     ],
     "giorno_contatore_controlli": "30/12",
-    "controlli_oggi": 2,
+    "controlli_oggi": 3,
     "ultima_valutazione": {
-      "data_ora": "30/12 15:04",
+      "data_ora": "30/12 21:14",
       "soglia": 2,
       "candidati": [
         {
@@ -415,7 +416,7 @@
           "ticker": "AAPL",
           "etichetta": "Azione",
           "criteri": 3,
-          "volatilita": 0.214,
+          "volatilita": 0.215,
           "in_portafoglio": false
         },
         {
@@ -426,6 +427,13 @@
           "in_portafoglio": false
         },
         {
+          "ticker": "AMZN",
+          "etichetta": "Azione",
+          "criteri": 3,
+          "volatilita": 0.326,
+          "in_portafoglio": false
+        },
+        {
           "ticker": "EUNA.DE",
           "etichetta": "ETF",
           "criteri": 2,
@@ -433,31 +441,24 @@
           "in_portafoglio": false
         },
         {
-          "ticker": "AMZN",
-          "etichetta": "Azione",
-          "criteri": 2,
-          "volatilita": 0.326,
-          "in_portafoglio": false
-        },
-        {
           "ticker": "GOOGL",
           "etichetta": "Azione",
           "criteri": 2,
-          "volatilita": 0.376,
+          "volatilita": 0.377,
           "in_portafoglio": false
         },
         {
           "ticker": "BTC-USD",
           "etichetta": "Crypto",
           "criteri": 2,
-          "volatilita": 0.492,
+          "volatilita": 0.49,
           "in_portafoglio": false
         },
         {
           "ticker": "ETH-USD",
           "etichetta": "Crypto",
           "criteri": 1,
-          "volatilita": 0.508,
+          "volatilita": 0.505,
           "in_portafoglio": false
         }
       ],
