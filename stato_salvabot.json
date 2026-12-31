@@ -322,6 +322,7 @@
       30.119338832234018,
       30.386099845001983,
       30.386099845001983,
+      30.214110425285853,
       30.214110425285853
     ],
     "storico_eventi": [
@@ -331,11 +332,6 @@
       }
     ],
     "storico_punti": [
-      {
-        "data_ora": "21/12 22:31",
-        "saldo": 29.8,
-        "evento": false
-      },
       {
         "data_ora": "22/12 22:58",
         "saldo": 29.7,
@@ -380,6 +376,11 @@
         "data_ora": "30/12 23:31",
         "saldo": 30.21,
         "evento": false
+      },
+      {
+        "data_ora": "31/12 01:54",
+        "saldo": 30.21,
+        "evento": false
       }
     ],
     "storico_controlli_sicurezza": [
@@ -400,10 +401,10 @@
         "esito": "Nessuna variazione critica."
       }
     ],
-    "giorno_contatore_controlli": "30/12",
-    "controlli_oggi": 4,
+    "giorno_contatore_controlli": "31/12",
+    "controlli_oggi": 1,
     "ultima_valutazione": {
-      "data_ora": "30/12 23:31",
+      "data_ora": "31/12 01:54",
       "soglia": 2,
       "candidati": [
         {
@@ -417,7 +418,7 @@
           "ticker": "AAPL",
           "etichetta": "Azione",
           "criteri": 3,
-          "volatilita": 0.215,
+          "volatilita": 0.214,
           "in_portafoglio": false
         },
         {
@@ -451,15 +452,15 @@
         {
           "ticker": "BTC-USD",
           "etichetta": "Crypto",
-          "criteri": 2,
-          "volatilita": 0.495,
+          "criteri": 1,
+          "volatilita": 0.502,
           "in_portafoglio": false
         },
         {
           "ticker": "ETH-USD",
           "etichetta": "Crypto",
           "criteri": 1,
-          "volatilita": 0.507,
+          "volatilita": 0.519,
           "in_portafoglio": false
         }
       ],
