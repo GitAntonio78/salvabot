@@ -326,6 +326,7 @@
       30.214110425285853,
       30.386099845001983,
       30.386099845001983,
+      30.386099845001983,
       30.386099845001983
     ],
     "storico_eventi": [
@@ -335,11 +336,6 @@
       }
     ],
     "storico_punti": [
-      {
-        "data_ora": "22/12 22:58",
-        "saldo": 29.7,
-        "evento": false
-      },
       {
         "data_ora": "23/12 22:50",
         "saldo": 29.9,
@@ -384,6 +380,11 @@
         "data_ora": "31/12 23:28",
         "saldo": 30.39,
         "evento": false
+      },
+      {
+        "data_ora": "01/01 02:06",
+        "saldo": 30.39,
+        "evento": false
       }
     ],
     "storico_controlli_sicurezza": [
@@ -404,10 +405,10 @@
         "esito": "Nessuna variazione critica."
       }
     ],
-    "giorno_contatore_controlli": "31/12",
-    "controlli_oggi": 4,
+    "giorno_contatore_controlli": "01/01",
+    "controlli_oggi": 1,
     "ultima_valutazione": {
-      "data_ora": "31/12 23:28",
+      "data_ora": "01/01 02:06",
       "soglia": 2,
       "candidati": [
         {
@@ -432,6 +433,13 @@
           "in_portafoglio": false
         },
         {
+          "ticker": "AMZN",
+          "etichetta": "Azione",
+          "criteri": 3,
+          "volatilita": 0.326,
+          "in_portafoglio": false
+        },
+        {
           "ticker": "EUNA.DE",
           "etichetta": "ETF",
           "criteri": 2,
@@ -439,17 +447,10 @@
           "in_portafoglio": false
         },
         {
-          "ticker": "AMZN",
-          "etichetta": "Azione",
-          "criteri": 2,
-          "volatilita": 0.326,
-          "in_portafoglio": false
-        },
-        {
           "ticker": "GOOGL",
           "etichetta": "Azione",
           "criteri": 2,
-          "volatilita": 0.376,
+          "volatilita": 0.377,
           "in_portafoglio": false
         },
         {
